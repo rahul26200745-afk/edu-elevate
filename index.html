@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- saved from url=(0070)file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_1.html -->
+<!-- saved from url=(0070)file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_2.html -->
 <html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -532,9 +532,9 @@
 <nav>
   <div class="nav-logo">Edu Elevate</div>
   <div class="nav-links">
-    <a href="file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_1.html#subjects">Subjects</a>
-    <a href="file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_1.html#how">How It Works</a>
-    <a href="file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_1.html#contact">Contact</a>
+    <a href="file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_2.html#subjects">Subjects</a>
+    <a href="file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_2.html#how">How It Works</a>
+    <a href="file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_2.html#contact">Contact</a>
   </div>
 </nav>
 
@@ -545,8 +545,8 @@
     <h1>Learn.<br><span>Grow.</span>Succeed.</h1>
     <p class="hero-sub">Expert coaching for Class 8–12 students (Arts &amp; Science). Board exam prep, CUET entrance coaching, and personalized guidance — all under one roof in Tinsukia.</p>
     <div class="hero-btns">
-      <a href="file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_1.html#contact" class="btn-primary">Book a Free Trial →</a>
-      <a href="file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_1.html#subjects" class="btn-secondary">See Subjects</a>
+      <a href="file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_2.html#contact" class="btn-primary">Book a Free Trial →</a>
+      <a href="file:///C:/Users/Kamal%20Sharma/Downloads/rahul-sharma-tutoring_2.html#subjects" class="btn-secondary">See Subjects</a>
     </div>
   </div>
   <div class="hero-visual">
@@ -738,6 +738,15 @@
 <script>
   function handleSubmit(e) {
     e.preventDefault();
+    const name = document.getElementById('name').value;
+    const phone = document.getElementById('phone').value;
+    const subject = document.getElementById('subject').value;
+    const message = document.getElementById('message').value;
+
+    const text = `🎓 *New Admission Enquiry - Edu Elevate*%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Subject:* ${subject}%0A*Message:* ${message}`;
+
+    window.open(`https://wa.me/919854518961?text=${text}`, '_blank');
+
     document.getElementById('success-msg').style.display = 'block';
     e.target.reset();
     setTimeout(() => {
